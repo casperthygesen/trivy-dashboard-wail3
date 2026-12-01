@@ -1,4 +1,4 @@
-module github.com/cthtrifork/trivy-dashboard-wail3
+module github.com/casperthygesen/trivy-dashboard-wail3
 
 go 1.27.0
 

@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // lastScanFile is where the most recent scan is kept so the findings survive a restart: $TRIVY_SCANNER_VEX_FILE's

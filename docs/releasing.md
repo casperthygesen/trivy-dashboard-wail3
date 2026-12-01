@@ -22,7 +22,7 @@ The workflow then:
 3. calls `release.yml` with that version and the commit it started on (the head of `main`). That commit is built, and **no tag exists yet**: `release.yml` re-runs vet, tests and `govulncheck` (in a `checks` job beside the binary build, not before it), builds the binary, and publishes the
    release (the draft Release Drafter wrote for that version, with the assets attached; publishing sets the release's target to the built commit and GitHub creates the tag there) (binary, tarball, signed `.deb` and `.rpm`, public key, CycloneDX SBOM, `SHA256SUMS`) and signed attestations. See [self-update](self-update.md) for why those assets
    have the names they do. The same run also pushes the headless container image to
-   `ghcr.io/cthtrifork/trivy-dashboard-wail3` (tags `1.2.3`, `v1.2.3`, and `latest` for a final release) with a signed
+   `ghcr.io/casperthygesen/trivy-dashboard-wail3` (tags `1.2.3`, `v1.2.3`, and `latest` for a final release) with a signed
    provenance attestation; see [headless](headless.md). The image is only pushed for a tagged release, never from a
    branch or a dry run, and only once `checks` has passed. It builds beside the binary, so a failure in the binary job
    (for example a missing signing key) does not stop the image from being pushed; the GitHub release is only created
@@ -79,8 +79,8 @@ is a good place). Rotating the key means updating the secrets; users import the 
 ## Packages
 
 `scripts/package-linux.sh` runs `wails3 tool package` (nfpm) with `build/linux/nfpm/nfpm.yaml`. They install the
-binary to `/usr/bin/trivy-scanner`, the launcher `build/linux/io.github.cthtrifork.trivy-scanner.desktop` (category Security, startup
-notification, `StartupWMClass=io.github.cthtrifork.trivy-scanner`, matching `ApplicationID` in `main.go`) and the icon in hicolor (256px PNG
+binary to `/usr/bin/trivy-scanner`, the launcher `build/linux/io.github.casperthygesen.trivy-scanner.desktop` (category Security, startup
+notification, `StartupWMClass=io.github.casperthygesen.trivy-scanner`, matching `ApplicationID` in `main.go`) and the icon in hicolor (256px PNG
 and scalable SVG). Dependencies are `libgtk-4-1` and `libwebkitgtk-6.0-4` (`gtk4`, `webkitgtk6.0` for the rpm), and
 podman is recommended. The packages are built from the Ubuntu 24.04 binary, so the Fedora package needs a Fedora with
 WebKitGTK 6 and a glibc that new. Try it locally with a built binary: `make wails3-install` then
@@ -130,16 +130,16 @@ The release job signs a SLSA build-provenance attestation for the binary, tarbal
 the binary, then verifies them itself before creating the release. To check a download by hand:
 
 ```sh
-gh attestation verify trivy-scanner_linux_amd64 --repo cthtrifork/trivy-dashboard-wail3
-gh attestation verify trivy-scanner_linux_amd64 --repo cthtrifork/trivy-dashboard-wail3 \
+gh attestation verify trivy-scanner_linux_amd64 --repo casperthygesen/trivy-dashboard-wail3
+gh attestation verify trivy-scanner_linux_amd64 --repo casperthygesen/trivy-dashboard-wail3 \
   --predicate-type https://cyclonedx.org/bom
 ```
 
 With immutable releases on, GitHub's own attestation covers the tag, commit and assets, and the CLI checks it:
 
 ```sh
-gh release verify v1.2.3 --repo cthtrifork/trivy-dashboard-wail3
-gh release verify-asset v1.2.3 trivy-scanner_linux_amd64 --repo cthtrifork/trivy-dashboard-wail3
+gh release verify v1.2.3 --repo casperthygesen/trivy-dashboard-wail3
+gh release verify-asset v1.2.3 trivy-scanner_linux_amd64 --repo casperthygesen/trivy-dashboard-wail3
 ```
 
 The packages are also signed with the release PGP key. Import `trivy-scanner-release-key.asc` from the release, check

@@ -9,7 +9,7 @@ Practical notes for working in the cloud sandbox this repo has mostly been devel
 ```sh
 git push -u origin claude/<topic>
 git remote set-branches --add origin claude/<topic>; git fetch --depth=1 origin claude/<topic>   # shallow clone: give the stop hook a tracking ref
-gh api repos/cthtrifork/trivy-dashboard-wail3/pulls -f title='…' -f head=claude/<topic> -f base=main -f body='…' --jq .html_url
+gh api repos/casperthygesen/trivy-dashboard-wail3/pulls -f title='…' -f head=claude/<topic> -f base=main -f body='…' --jq .html_url
 ```
 
 The PR title follows `type(scope)!: summary` (`docs/releasing.md`, *Release notes*); the *PR title* workflow validates it and labels the PR from it.

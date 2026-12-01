@@ -6,7 +6,7 @@ adapted to this app. Open **Options → App updates** and press **Check for upda
 
 ## What happens
 
-1. **Check for updates…** asks the GitHub API for the latest release of `cthtrifork/trivy-dashboard-wail3`. It only
+1. **Check for updates…** asks the GitHub API for the latest release of `casperthygesen/trivy-dashboard-wail3`. It only
    looks; the button then becomes **Download vX.Y.Z** if the release is newer.
 2. **Download** fetches the binary and checks it against `SHA256SUMS` from the same release. Nothing is installed if
    it does not match. The button becomes **Restart & apply**.
@@ -50,7 +50,7 @@ entry**. The tarball has three, so it would be rejected, and the default asset m
 lists it first. `internal/selfupdate` therefore skips archives when matching.
 
 Release tags must be semantic versions (`v1.2.3`, `v1.2.3-rc.1`); the leading `v` is handled on both sides.
-The version is stamped into the binary with `-ldflags "-X github.com/cthtrifork/trivy-dashboard-wail3/internal/app.version=<tag>"` (the tutorial's `currentVersion`).
+The version is stamped into the binary with `-ldflags "-X github.com/casperthygesen/trivy-dashboard-wail3/internal/app.version=<tag>"` (the tutorial's `currentVersion`).
 
 ## Security
 

@@ -1,6 +1,6 @@
 # Install
 
-Linux amd64 only. Every release on the [releases page](https://github.com/cthtrifork/trivy-dashboard-wail3/releases)
+Linux amd64 only. Every release on the [releases page](https://github.com/casperthygesen/trivy-dashboard-wail3/releases)
 has a `.deb`, an `.rpm`, a tarball, the raw binary, `SHA256SUMS` and `trivy-scanner-release-key.asc` (the public key that
 signed the packages). Replace `<version>` below with the tag, for example `v1.2.3`.
 
@@ -50,7 +50,7 @@ rpm --checksig trivy-scanner_<version>_x86_64.rpm
 # deb: see "Verifying a release" in releasing.md for the gpg commands
 ```
 
-Build provenance: `gh attestation verify <file> --repo cthtrifork/trivy-dashboard-wail3`. Details:
+Build provenance: `gh attestation verify <file> --repo casperthygesen/trivy-dashboard-wail3`. Details:
 [releasing.md](releasing.md#verifying-a-release).
 
 ## Any other distribution: tarball or raw binary
@@ -62,7 +62,7 @@ trivy-scanner
 ```
 
 Install GTK 4 and WebKitGTK 6 from your distribution first (Arch: `gtk4 webkitgtk-6.0`). The tarball and raw binary
-do not install a launcher entry or icon. To add one, copy `build/linux/io.github.cthtrifork.trivy-scanner.desktop` from the repository to
+do not install a launcher entry or icon. To add one, copy `build/linux/io.github.casperthygesen.trivy-scanner.desktop` from the repository to
 `~/.local/share/applications/`, with `Exec=` pointing at the binary. A binary in a writable directory can also update
 itself, see [self-update.md](self-update.md).
 
