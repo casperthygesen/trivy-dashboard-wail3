@@ -25,7 +25,7 @@ import * as $models from "./models.js";
  * @returns {$CancellablePromise<void>}
  */
 export function Cancel() {
-    return $Call.ByID(3191116219);
+    return $Call.ByID(851861726);
 }
 
 /**
@@ -34,7 +34,7 @@ export function Cancel() {
  * @returns {$CancellablePromise<$models.UpdateStatus>}
  */
 export function CheckForUpdates() {
-    return $Call.ByID(1912269192).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(2976043451).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType0($result);
     }));
 }
@@ -46,7 +46,7 @@ export function CheckForUpdates() {
  * @returns {$CancellablePromise<string>}
  */
 export function CheckIgnoreFile(text) {
-    return $Call.ByID(1401448923, text);
+    return $Call.ByID(1451784112, text);
 }
 
 /**
@@ -55,7 +55,7 @@ export function CheckIgnoreFile(text) {
  * @returns {$CancellablePromise<string>}
  */
 export function CheckIgnorePolicy(text) {
-    return $Call.ByID(1552653431, text);
+    return $Call.ByID(3261770520, text);
 }
 
 /**
@@ -65,7 +65,7 @@ export function CheckIgnorePolicy(text) {
  * @returns {$CancellablePromise<trivy$0.CompareResult | null>}
  */
 export function Compare(req) {
-    return $Call.ByID(1048582356, req).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(2953203851, req).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType2($result);
     }));
 }
@@ -75,7 +75,7 @@ export function Compare(req) {
  * @returns {$CancellablePromise<$models.AppConfig>}
  */
 export function Config() {
-    return $Call.ByID(4070025319).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(3098114058).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType3($result);
     }));
 }
@@ -88,7 +88,7 @@ export function Config() {
  * @returns {$CancellablePromise<void>}
  */
 export function CopyText(text) {
-    return $Call.ByID(1862820627, text);
+    return $Call.ByID(2539285810, text);
 }
 
 /**
@@ -96,7 +96,7 @@ export function CopyText(text) {
  * @returns {$CancellablePromise<$models.Footprint>}
  */
 export function Footprint() {
-    return $Call.ByID(1307495092).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(1923348519).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType4($result);
     }));
 }
@@ -108,7 +108,7 @@ export function Footprint() {
  * @returns {$CancellablePromise<void>}
  */
 export function InstallUpdate() {
-    return $Call.ByID(3236230593);
+    return $Call.ByID(3624117590);
 }
 
 /**
@@ -119,7 +119,7 @@ export function InstallUpdate() {
  * @returns {$CancellablePromise<string>}
  */
 export function LatestTag(repo, baseTag) {
-    return $Call.ByID(2547070678, repo, baseTag);
+    return $Call.ByID(3477820477, repo, baseTag);
 }
 
 /**
@@ -128,7 +128,7 @@ export function LatestTag(repo, baseTag) {
  * @returns {$CancellablePromise<string[]>}
  */
 export function ListTags(repo) {
-    return $Call.ByID(2748210604, repo).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(463284077, repo).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType5($result);
     }));
 }
@@ -138,7 +138,7 @@ export function ListTags(repo) {
  * @returns {$CancellablePromise<$models.Mode>}
  */
 export function Mode() {
-    return $Call.ByID(401150642).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(3728991967).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType6($result);
     }));
 }
@@ -148,7 +148,7 @@ export function Mode() {
  * @returns {$CancellablePromise<string>}
  */
 export function PodmanVersion() {
-    return $Call.ByID(3078784692);
+    return $Call.ByID(1659372347);
 }
 
 /**
@@ -156,7 +156,7 @@ export function PodmanVersion() {
  * @returns {$CancellablePromise<void>}
  */
 export function RestartToUpdate() {
-    return $Call.ByID(1624260660);
+    return $Call.ByID(2123481067);
 }
 
 /**
@@ -168,7 +168,7 @@ export function RestartToUpdate() {
  * @returns {$CancellablePromise<void>}
  */
 export function RestoreScan(res) {
-    return $Call.ByID(2957415868, res);
+    return $Call.ByID(1380425187, res);
 }
 
 /**
@@ -177,7 +177,7 @@ export function RestoreScan(res) {
  * @returns {$CancellablePromise<trivy$0.RuleSummaries>}
  */
 export function RuleHelp() {
-    return $Call.ByID(1293256368).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(1131290213).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType7($result);
     }));
 }
@@ -189,7 +189,7 @@ export function RuleHelp() {
  * @returns {$CancellablePromise<trivy$0.ScanResult | null>}
  */
 export function Scan(req) {
-    return $Call.ByID(833560712, req).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(2166089245, req).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType9($result);
     }));
 }
@@ -200,7 +200,7 @@ export function Scan(req) {
  * @returns {$CancellablePromise<$models.ImageParts>}
  */
 export function SplitImage(ref) {
-    return $Call.ByID(1978002968, ref).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(3919719537, ref).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType10($result);
     }));
 }
@@ -213,7 +213,7 @@ export function SplitImage(ref) {
  * @returns {$CancellablePromise<boolean>}
  */
 export function UpdateDB(trivyImage) {
-    return $Call.ByID(1972938038, trivyImage);
+    return $Call.ByID(2728354619, trivyImage);
 }
 
 /**
@@ -221,7 +221,7 @@ export function UpdateDB(trivyImage) {
  * @returns {$CancellablePromise<$models.UpdateInfo>}
  */
 export function UpdateInfo() {
-    return $Call.ByID(2877341576).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(54562445).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType11($result);
     }));
 }
@@ -233,7 +233,7 @@ export function UpdateInfo() {
  * @returns {$CancellablePromise<void>}
  */
 export function VEXDelete(image, key) {
-    return $Call.ByID(1333639295, image, key);
+    return $Call.ByID(3255057320, image, key);
 }
 
 /**
@@ -247,7 +247,7 @@ export function VEXDelete(image, key) {
  * @returns {$CancellablePromise<string>}
  */
 export function VEXExport(image, author, role, onlyCurrent) {
-    return $Call.ByID(3816167810, image, author, role, onlyCurrent);
+    return $Call.ByID(2786165073, image, author, role, onlyCurrent);
 }
 
 /**
@@ -264,7 +264,7 @@ export function VEXExport(image, author, role, onlyCurrent) {
  * @returns {$CancellablePromise<trivy$0.ImportReport>}
  */
 export function VEXImport(image, doc, markRest, minSeverity) {
-    return $Call.ByID(1138230009, image, doc, markRest, minSeverity).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(4050367522, image, doc, markRest, minSeverity).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType12($result);
     }));
 }
@@ -275,7 +275,7 @@ export function VEXImport(image, doc, markRest, minSeverity) {
  * @returns {$CancellablePromise<trivy$0.VEXEntry[]>}
  */
 export function VEXList(image) {
-    return $Call.ByID(1476021980, image).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(3733842339, image).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType14($result);
     }));
 }
@@ -290,7 +290,7 @@ export function VEXList(image) {
  * @returns {$CancellablePromise<number>}
  */
 export function VEXMarkUnassessed(image, author, minSeverity) {
-    return $Call.ByID(2268542789, image, author, minSeverity);
+    return $Call.ByID(3872947010, image, author, minSeverity);
 }
 
 /**
@@ -304,7 +304,7 @@ export function VEXMarkUnassessed(image, author, minSeverity) {
  * @returns {$CancellablePromise<string>}
  */
 export function VEXSave(image, author, role, onlyCurrent) {
-    return $Call.ByID(443200785, image, author, role, onlyCurrent);
+    return $Call.ByID(3454426166, image, author, role, onlyCurrent);
 }
 
 /**
@@ -314,7 +314,7 @@ export function VEXSave(image, author, role, onlyCurrent) {
  * @returns {$CancellablePromise<trivy$0.VEXEntry>}
  */
 export function VEXSet(image, e) {
-    return $Call.ByID(537230204, image, e).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(736797737, image, e).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType13($result);
     }));
 }
@@ -327,7 +327,7 @@ export function VEXSet(image, e) {
  * @returns {$CancellablePromise<string>}
  */
 export function ValidateImage(ref) {
-    return $Call.ByID(1541138352, ref);
+    return $Call.ByID(544513039, ref);
 }
 
 /**
@@ -336,7 +336,7 @@ export function ValidateImage(ref) {
  * @returns {$CancellablePromise<trivy$0.Vocabulary>}
  */
 export function Vocabulary() {
-    return $Call.ByID(606957865).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(439889856).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType15($result);
     }));
 }
