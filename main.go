@@ -5,7 +5,7 @@ import (
 	"io/fs"
 	"log"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/app"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/app"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
@@ -28,7 +28,7 @@ func main() {
 		// Linux: GTK4 reports the application id as the window's Wayland app_id and X11 class, and
 		// KDE/GNOME match it to the .desktop file of the same name (the launcher icon and grouping).
 		// Keep it equal to the desktop file name and its StartupWMClass in build/linux.
-		Linux: application.LinuxOptions{ApplicationID: "io.github.cthtrifork.trivy-scanner", ProgramName: "io.github.cthtrifork.trivy-scanner"},
+		Linux: application.LinuxOptions{ApplicationID: "io.github.casperthygesen.trivy-scanner", ProgramName: "io.github.casperthygesen.trivy-scanner"},
 	})
 	// After New (an update restart re-launches this binary and New diverts it into the swap
 	// helper) and before Run, as the Wails self-update tutorial prescribes.

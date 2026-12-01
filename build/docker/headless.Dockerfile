@@ -15,7 +15,7 @@ COPY internal ./internal
 COPY --from=frontend /src/frontend/dist ./frontend/dist
 ARG VERSION=dev
 RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
-    go build -tags server,production -trimpath -ldflags "-w -s -X github.com/cthtrifork/trivy-dashboard-wail3/internal/app.version=${VERSION}" -o /out/trivy-scanner .
+    go build -tags server,production -trimpath -ldflags "-w -s -X github.com/casperthygesen/trivy-dashboard-wail3/internal/app.version=${VERSION}" -o /out/trivy-scanner .
 
 # The app only needs the podman *client*: scans run on the host's podman through its API socket.
 # Upstream's static podman-remote runs on a static base like Chainguard's (Alpine's is linked against musl). Keep

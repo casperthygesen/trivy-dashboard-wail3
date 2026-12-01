@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // blockingEngine stands in for podman: RunTrivy blocks until its context is cancelled.

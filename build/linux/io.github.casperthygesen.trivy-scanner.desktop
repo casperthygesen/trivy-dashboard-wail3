@@ -11,4 +11,4 @@ Categories=Security;System;Utility;
 Keywords=trivy;vulnerability;cve;container;podman;sbom;security;
 StartupNotify=true
 # Matches the GTK application id the app sets (main.go), which is the Wayland app_id; the file name must be the same id.
-StartupWMClass=io.github.cthtrifork.trivy-scanner
+StartupWMClass=io.github.casperthygesen.trivy-scanner

@@ -81,10 +81,10 @@ dev-frontend: ## Vite dev server with hot reload; then run: FRONTEND_DEVSERVER_U
 	cd frontend && npm run dev
 
 build: frontend ## Desktop release build (needs GTK4 + WebKitGTK 6)
-	go build -tags production -trimpath -buildvcs=false -ldflags "-w -s -X github.com/cthtrifork/trivy-dashboard-wail3/internal/app.version=$(VERSION)" -o $(OUT) .
+	go build -tags production -trimpath -buildvcs=false -ldflags "-w -s -X github.com/casperthygesen/trivy-dashboard-wail3/internal/app.version=$(VERSION)" -o $(OUT) .
 
 build-server: frontend ## Headless server build, no GTK needed
-	CGO_ENABLED=0 go build -tags server,production -trimpath -buildvcs=false -ldflags "-w -s -X github.com/cthtrifork/trivy-dashboard-wail3/internal/app.version=$(VERSION)" -o $(OUT) .
+	CGO_ENABLED=0 go build -tags server,production -trimpath -buildvcs=false -ldflags "-w -s -X github.com/casperthygesen/trivy-dashboard-wail3/internal/app.version=$(VERSION)" -o $(OUT) .
 
 run: frontend ## Run the desktop app with real podman
 	go run .

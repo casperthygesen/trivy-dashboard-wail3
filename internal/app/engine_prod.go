@@ -5,7 +5,7 @@ package app
 import (
 	"log"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // newEngine returns nil, which makes the scanner use real podman. Production
