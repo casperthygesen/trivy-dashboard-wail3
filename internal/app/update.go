@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/selfupdate"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/selfupdate"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/updater"
 )
@@ -122,7 +122,7 @@ func (s *ScanService) RestartToUpdate() error {
 	return s.app.Updater.Restart(context.Background())
 }
 
-// version is stamped at release time: -ldflags "-X github.com/cthtrifork/trivy-dashboard-wail3/internal/app.version=v1.2.3".
+// version is stamped at release time: -ldflags "-X github.com/casperthygesen/trivy-dashboard-wail3/internal/app.version=v1.2.3".
 var version = "dev"
 
 // Version is the stamped release version, or "dev" for an unstamped build.

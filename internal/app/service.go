@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 
 	"github.com/wailsapp/wails/v3/pkg/application"
 )

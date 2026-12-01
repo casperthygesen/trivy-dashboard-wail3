@@ -17,7 +17,7 @@ your machine                          server (podman only)
 
 ## Quick start: the published image
 
-Every release publishes the image to `ghcr.io/cthtrifork/trivy-dashboard-wail3` (tags `latest`, `1.2.3`, `v1.2.3`). No clone or build needed:
+Every release publishes the image to `ghcr.io/casperthygesen/trivy-dashboard-wail3` (tags `latest`, `1.2.3`, `v1.2.3`). No clone or build needed:
 
 ```sh
 # 1. Let the app talk to the server's podman through its API socket (rootless).
@@ -29,12 +29,12 @@ podman run -d --name trivy-scanner --restart unless-stopped \
   --network host --security-opt label=disable --userns=keep-id \
   -v "$XDG_RUNTIME_DIR/podman/podman.sock:/run/podman/podman.sock" \
   -v trivy-scanner-data:/data \
-  ghcr.io/cthtrifork/trivy-dashboard-wail3:latest
+  ghcr.io/casperthygesen/trivy-dashboard-wail3:latest
 ```
 
-The release also attests the project's OpenVEX document (`build/vex/openvex.json`) to the image, so Trivy can use it: `trivy image --vex oci ghcr.io/cthtrifork/trivy-dashboard-wail3:latest`. The same document is also in the image at `/usr/share/doc/trivy-scanner/trivy-scanner.vex.json` and attached to each GitHub release as `trivy-scanner_<version>.vex.json`, for scanners that take a file (`grype <image> --vex trivy-scanner_<version>.vex.json`, `trivy image --vex <file>`). Scanners do not find the copy inside the image by themselves, and Docker Scout ignores an embedded VEX file when the image has any attestation (this image has provenance and SBOM attestations); for Scout use `docker scout cves <image> --vex-location <dir with the release's .vex.json>`. Product IDs in statements: `pkg:oci/...` for Trivy's `--vex oci`, `pkg:docker/...` for Scout. Verify the attestation with `gh attestation verify oci://ghcr.io/cthtrifork/trivy-dashboard-wail3:latest --repo cthtrifork/trivy-dashboard-wail3 --predicate-type https://openvex.dev/ns/v0.2.0`.
+The release also attests the project's OpenVEX document (`build/vex/openvex.json`) to the image, so Trivy can use it: `trivy image --vex oci ghcr.io/casperthygesen/trivy-dashboard-wail3:latest`. The same document is also in the image at `/usr/share/doc/trivy-scanner/trivy-scanner.vex.json` and attached to each GitHub release as `trivy-scanner_<version>.vex.json`, for scanners that take a file (`grype <image> --vex trivy-scanner_<version>.vex.json`, `trivy image --vex <file>`). Scanners do not find the copy inside the image by themselves, and Docker Scout ignores an embedded VEX file when the image has any attestation (this image has provenance and SBOM attestations); for Scout use `docker scout cves <image> --vex-location <dir with the release's .vex.json>`. Product IDs in statements: `pkg:oci/...` for Trivy's `--vex oci`, `pkg:docker/...` for Scout. Verify the attestation with `gh attestation verify oci://ghcr.io/casperthygesen/trivy-dashboard-wail3:latest --repo casperthygesen/trivy-dashboard-wail3 --predicate-type https://openvex.dev/ns/v0.2.0`.
 
-Then open the SSH tunnel as described below. To update: `podman pull ghcr.io/cthtrifork/trivy-dashboard-wail3:latest`, `podman rm -f trivy-scanner`, and repeat the `podman run`. If the package is private, `podman login ghcr.io` first with a token that has `read:packages`.
+Then open the SSH tunnel as described below. To update: `podman pull ghcr.io/casperthygesen/trivy-dashboard-wail3:latest`, `podman rm -f trivy-scanner`, and repeat the `podman run`. If the package is private, `podman login ghcr.io` first with a token that has `read:packages`.
 
 ## One-time setup (build from source)
 
@@ -45,7 +45,7 @@ systemctl --user enable --now podman.socket
 sudo loginctl enable-linger "$USER"
 
 # 2. Get the code and build the image (Go runs inside the build, not on the host).
-git clone https://github.com/cthtrifork/trivy-dashboard-wail3.git
+git clone https://github.com/casperthygesen/trivy-dashboard-wail3.git
 cd trivy-dashboard-wail3
 podman build -t trivy-scanner --build-arg VERSION="$(git describe --tags --always)" -f build/docker/headless.Dockerfile .
 

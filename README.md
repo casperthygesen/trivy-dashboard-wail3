@@ -1,8 +1,8 @@
 # Trivy Scanner (Wails v3)
 
-[![CI](https://github.com/cthtrifork/trivy-dashboard-wail3/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cthtrifork/trivy-dashboard-wail3/actions/workflows/ci.yml)
-[![Security](https://github.com/cthtrifork/trivy-dashboard-wail3/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/cthtrifork/trivy-dashboard-wail3/actions/workflows/security.yml)
-[![Release](https://img.shields.io/github/v/release/cthtrifork/trivy-dashboard-wail3)](https://github.com/cthtrifork/trivy-dashboard-wail3/releases)
+[![CI](https://github.com/casperthygesen/trivy-dashboard-wail3/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/casperthygesen/trivy-dashboard-wail3/actions/workflows/ci.yml)
+[![Security](https://github.com/casperthygesen/trivy-dashboard-wail3/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/casperthygesen/trivy-dashboard-wail3/actions/workflows/security.yml)
+[![Release](https://img.shields.io/github/v/release/casperthygesen/trivy-dashboard-wail3)](https://github.com/casperthygesen/trivy-dashboard-wail3/releases)
 
 Scan a container image with [Trivy](https://trivy.dev), then see each vulnerability in the context of the image's SBOM: which component carries it, how it got into the image, and what depends on it. Decisions are recorded as [OpenVEX](https://openvex.dev).
 
@@ -12,11 +12,11 @@ Scan a container image with [Trivy](https://trivy.dev), then see each vulnerabil
 4. **Assess** with plain-language guidance, and keep the decision for new tags.
 5. **Share** your decisions as clean, valid OpenVEX, and bring in other people's.
 
-![Priorities view with an expanded row showing the reasons for its rank](https://raw.githubusercontent.com/cthtrifork/trivy-dashboard-wail3/bot/update-screenshots/docs/screenshots/01b-priorities-expanded-row.png)
+![Priorities view with an expanded row showing the reasons for its rank](https://raw.githubusercontent.com/casperthygesen/trivy-dashboard-wail3/bot/update-screenshots/docs/screenshots/01b-priorities-expanded-row.png)
 
 ## Install
 
-Linux amd64 packages (`.deb`, `.rpm`), a tarball and signed checksums are on the [releases page](https://github.com/cthtrifork/trivy-dashboard-wail3/releases). Needs GTK4, WebKitGTK 6 and `podman`. Steps and signature check: [`docs/install.md`](docs/install.md). Release builds can [self-update](docs/self-update.md).
+Linux amd64 packages (`.deb`, `.rpm`), a tarball and signed checksums are on the [releases page](https://github.com/casperthygesen/trivy-dashboard-wail3/releases). Needs GTK4, WebKitGTK 6 and `podman`. Steps and signature check: [`docs/install.md`](docs/install.md). Release builds can [self-update](docs/self-update.md).
 
 ## Documentation
 - Configuration and building from source: [`docs/development.md`](docs/development.md)

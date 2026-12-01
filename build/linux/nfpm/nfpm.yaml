@@ -11,8 +11,8 @@ maintainer: Trivy Scanner maintainers <noreply@users.noreply.github.com>
 description: |-
   Scan container images with Trivy running in Podman.
   Shortlists the vulnerabilities that matter, with a reason for each rank.
-vendor: cthtrifork
-homepage: https://github.com/cthtrifork/trivy-dashboard-wail3
+vendor: casperthygesen
+homepage: https://github.com/casperthygesen/trivy-dashboard-wail3
 license: MIT
 
 contents:
@@ -20,8 +20,8 @@ contents:
     dst: /usr/bin/trivy-scanner
     file_info:
       mode: 0755
-  - src: ./build/linux/io.github.cthtrifork.trivy-scanner.desktop
-    dst: /usr/share/applications/io.github.cthtrifork.trivy-scanner.desktop
+  - src: ./build/linux/io.github.casperthygesen.trivy-scanner.desktop
+    dst: /usr/share/applications/io.github.casperthygesen.trivy-scanner.desktop
   - src: ./build/appicon.png
     dst: /usr/share/icons/hicolor/256x256/apps/trivy-scanner.png
   - src: ./frontend/public/favicon.svg

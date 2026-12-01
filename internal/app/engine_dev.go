@@ -5,7 +5,7 @@ package app
 import (
 	"context"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // fakePodmanFlag switches a development build to recorded scan data.

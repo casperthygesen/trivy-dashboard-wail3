@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"runtime"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // ConfigPath is one resolved location the app reads or writes.

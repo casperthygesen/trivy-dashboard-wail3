@@ -3,7 +3,7 @@ package app
 import (
 	"github.com/caarlos0/env/v11"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // settings are all the environment variables the app documents. The desc and def tags feed the

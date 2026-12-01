@@ -3,7 +3,7 @@ package app
 import (
 	"testing"
 
-	"github.com/cthtrifork/trivy-dashboard-wail3/internal/trivy"
+	"github.com/casperthygesen/trivy-dashboard-wail3/internal/trivy"
 )
 
 // The def tags are literals, so keep the two URL defaults in step with the real ones.
