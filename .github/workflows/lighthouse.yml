@@ -75,7 +75,7 @@ jobs:
         env:
           CHROME_PATH: /usr/bin/google-chrome
           # renovate: datasource=npm depName=lighthouse
-          LIGHTHOUSE_VERSION: 13.7.0
+          LIGHTHOUSE_VERSION: 13.8.0
         run: |
           google-chrome --version
           scripts/lighthouse.sh
